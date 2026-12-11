@@ -2,7 +2,7 @@
 
 Alat pengingat berdiri berbasis ESP32 dan sensor gaya FSR402 yang dipasang di alas kursi. Kalau kamu duduk terlalu lama, alat ini mengingatkanmu untuk berdiri dan bergerak.
 
-Video Short: link menyusul setelah upload.
+Video Short: https://www.youtube.com/shorts/-ulKTdDu340
 
 ## Masalah
 
